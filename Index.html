@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank You</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    overflow:hidden;
+}
+
+.card{
+    width:700px;
+    max-width:90%;
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+    animation:slideUp 1.5s ease;
+}
+
+h1{
+    color:#ff4d6d;
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+p{
+    color:#555;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.heart{
+    font-size:70px;
+    margin:20px 0;
+    animation:heartbeat 1s infinite;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#ff4d6d;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#e63956;
+}
+
+@keyframes heartbeat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+
+@keyframes slideUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+    <h1>💝 THANK YOU 💝</h1>
+
+    <p>
+        Thank you so much for the beautiful gifts. ❤️
+        Your kindness, thoughtfulness, and effort truly touched my heart.
+    </p>
+
+    <br>
+
+    <p>
+        The gifts were wonderful, but the love behind them made them even more special.
+        You made my day brighter and my smile bigger.
+    </p>
+
+    <div class="heart">❤️</div>
+
+    <p><b>Forever Grateful ✨</b></p>
+
+    <a href="#" class="btn">With Love & Thanks</a>
+</div>
+
+</body>
+</html>
